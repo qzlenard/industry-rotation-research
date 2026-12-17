@@ -1,0 +1,90 @@
+{
+  "source": "synthetic",
+  "absolute_tolerance": 1e-06,
+  "checks": [
+    {
+      "account": "P0",
+      "case": "J0",
+      "loss": "none",
+      "control": "free",
+      "annual": 0.0187842292188
+    },
+    {
+      "account": "P0",
+      "case": "J12",
+      "loss": "none",
+      "control": "free",
+      "annual": 0.0216100260857
+    },
+    {
+      "account": "P0",
+      "case": "J5",
+      "loss": "L2",
+      "control": "free",
+      "annual": 0.0386448318252
+    },
+    {
+      "account": "P0",
+      "case": "J7",
+      "loss": "L2",
+      "control": "free",
+      "annual": 0.0398871243632
+    },
+    {
+      "account": "P0",
+      "case": "R",
+      "loss": "L2",
+      "control": "free",
+      "annual": 0.0481903378898
+    },
+    {
+      "account": "P0",
+      "case": "J1",
+      "loss": "L2",
+      "control": "free",
+      "annual": 0.0105908765655
+    },
+    {
+      "account": "P1",
+      "case": "J0",
+      "loss": "none",
+      "control": "free",
+      "annual": 0.0209333813592
+    },
+    {
+      "account": "P1",
+      "case": "J12",
+      "loss": "none",
+      "control": "free",
+      "annual": 0.0277018242113
+    },
+    {
+      "account": "P1",
+      "case": "J5",
+      "loss": "L2",
+      "control": "free",
+      "annual": 0.03638504364
+    },
+    {
+      "account": "P1",
+      "case": "J7",
+      "loss": "L2",
+      "control": "free",
+      "annual": 0.0372648236518
+    },
+    {
+      "account": "P1",
+      "case": "R",
+      "loss": "L2",
+      "control": "free",
+      "annual": 0.0440432473923
+    },
+    {
+      "account": "P1",
+      "case": "J1",
+      "loss": "L2",
+      "control": "free",
+      "annual": 0.0148697518954
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "market_seed": 70427,
+  "search_seed": 20261908,
+  "noise_seed": 812171,
+  "banks": [
+    "C",
+    "D",
+    "E",
+    "G",
+    "R"
+  ],
+  "style_order": [
+    "market_beta",
+    "momentum",
+    "short_reversal",
+    "residual_volatility",
+    "liquidity",
+    "value",
+    "growth",
+    "profitability",
+    "size",
+    "physical_beta"
+  ],
+  "search": {
+    "initial": 96,
+    "additional": 64,
+    "rounds": 2,
+    "min_nodes": 4,
+    "max_nodes": 8,
+    "min_ic_months": 48,
+    "max_rank_similarity": 0.95
+  },
+  "matrix": {
+    "ages": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "losses": [
+      "L2",
+      "U",
+      "L3"
+    ],
+    "edf": 12,
+    "style_only_edf": 4,
+    "tolerance": 0.02,
+    "noise_tolerance": 0.0001,
+    "lookback": 36,
+    "shrink": 0.5,
+    "budget": 0.06,
+    "beta_tolerance": 0.005,
+    "costs": [
+      0,
+      10,
+      20,
+      50
+    ]
+  },
+  "split": {
+    "warmup": 3,
+    "train": 32,
+    "embargo": 1,
+    "test": 64
+  },
+  "pairs": [
+    [
+      "J5",
+      "J1"
+    ],
+    [
+      "J5",
+      "J3"
+    ],
+    [
+      "J5",
+      "J4"
+    ],
+    [
+      "J6",
+      "J5"
+    ],
+    [
+      "J7",
+      "R"
+    ],
+    [
+      "R",
+      "J5"
+    ],
+    [
+      "J1",
+      "J8"
+    ],
+    [
+      "D",
+      "J5"
+    ]
+  ]
+}

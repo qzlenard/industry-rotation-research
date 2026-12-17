@@ -1,0 +1,27 @@
+# Everything is private unless this release explicitly allows it.
+*
+!*/
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/pyproject.toml
+!/requirements.lock
+!/src/general_quant/**/*.py
+!/src/general_quant/pipelines/protocol.json
+!/tests/**/*.py
+!/docs/*.md
+!/experiments/*/README.md
+!/experiments/*/expected.json
+!/scripts/check_release.py
+!/.github/workflows/test.yml
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+**/*.egg-info/
+**/.venv/
+**/.env*
+**/build/
+**/dist/
+**/runs/
+**/private/
+**/outputs/

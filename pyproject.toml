@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.47.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "industry-rotation-research"
+version = "0.1.0"
+description = "Testing genetic-programming signals, style timing and beta-matched industry portfolios"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==2.5.0", "scipy==1.18.0", "pandas==3.0.3", "threadpoolctl==3.6.0"]
+
+[project.optional-dependencies]
+test = ["pytest==9.1.1"]
+
+[project.scripts]
+rotation = "general_quant.cli.rotation:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["general_quant*"]
+
+[tool.setuptools.package-data]
+"general_quant.pipelines" = ["protocol.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers --strict-config"
