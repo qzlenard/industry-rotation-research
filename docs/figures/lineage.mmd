@@ -1,0 +1,29 @@
+flowchart TB
+    base["01　还原当时可见的数据<br/>成分变更与财报披露"] --> industry["02　每月从 30 个行业中选 5 个<br/>量价、基本面与市场状态 · V2–V4"]
+    industry --> stock["03　选完行业，怎样选股？<br/>风险约束与股票增强"]
+    industry --> gp["04　公式能自动发现吗？<br/>遗传编程与跨期复核"]
+    gp --> test["05　搜索能战胜随机吗？<br/>同预算与空模型对照"]
+    gp --> bank["06　哪些公式能继续用？<br/>动态入库与生命周期"]
+    test --> bridge["07　信号在哪一步失效？<br/>从候选、评分追到模拟持仓"]
+    bank --> bridge
+    stock --> bridge
+    bridge --> timing["08　为何转向风格择时？<br/>从事后五强到预测风格收益"]
+    timing --> loss["09　优化哪些行业的次序？<br/>全排序、前五与去冗余"]
+    timing --> lags["10　多早的信号有用？<br/>错位对照与四个时滞"]
+    loss --> beta["11　收益是否来自市场暴露？<br/>双 Beta、正交化与持仓匹配"]
+    lags --> beta
+    beta --> size["12　扩大信号库有用吗？<br/>家族规模与信息来源"]
+    beta --> window["13　模型该如何更新？<br/>主动调权、训练窗口与准入"]
+    size --> target["14　预测什么更有用？<br/>风格收益、赢家暴露与组合目标"]
+    window --> target
+    target --> replay["15　行业结论能传到股票吗？<br/>固定五行业，复核选股与成交"]
+    target --> low["16　单独预测弱的公式有用吗？<br/>直接排序与风格预测交叉对照"]
+    low --> controls["17　进化搜索究竟增加了什么？<br/>白噪声、行业置换与 Beta 匹配"]
+    classDef early fill:#F0F4FB,stroke:#95A9C3,color:#193654,stroke-width:1.4px
+    classDef model fill:#E2F5F0,stroke:#58A898,color:#104F49,stroke-width:1.5px
+    classDef check fill:#FFF3DF,stroke:#D39946,color:#6B400C,stroke-width:1.5px
+    classDef focus fill:#123855,stroke:#123855,color:#FFFFFF,stroke-width:1.5px
+    class base,industry,stock,gp,test,bank,bridge early
+    class timing,loss,lags,beta,size,window,target model
+    class low check
+    class replay,controls focus

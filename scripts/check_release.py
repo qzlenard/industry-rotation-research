@@ -1,13 +1,26 @@
 """Audit the staged Git snapshot or all reachable commits without printing matches."""
 
 import argparse
+from hashlib import sha256
 import re
 from pathlib import Path
 from subprocess import check_output
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+# Pin each reviewed export. Other binaries remain blocked, even under docs/figures.
+FIGURES = {
+    "docs/figures/performance.png": "3f6df7273f6e4853749c26f90894f44f6ea0f5a2eab126a39f3ea1db8dc54cc1",
+    "docs/figures/selection.png": "7be55b0d1f4819afd664c2e8242d353e8f1091187bee6400829639ddec1eb628",
+    "docs/figures/lineage.png": "8e2f1a204f897613312ba6de6b4b6551ef423cfcd47693fcce235aa571b2c1b1",
+    "docs/figures/research-tree.png": "d6e6e6a7731e63fb1a0ec6a2c7265fc56ce224f20adb5b051747acd06e6f848e",
+    "docs/figures/research-atlas.pdf": "78922a32b2179cc62053f86dbec5c38d1fa6cecdfd5cbcd7d22b311fe861890b",
+}
 REVIEWED = {
+    *FIGURES,
+    "docs/HISTORICAL.md",
+    "docs/figures/lineage.mmd",
+    "docs/figures/research-tree.mmd",
     ".gitignore",
     ".gitattributes",
     ".github/workflows/test.yml",
@@ -45,6 +58,10 @@ def git(*args):
 
 
 def issues(name, raw):
+    if name in FIGURES:
+        if sha256(raw).hexdigest() != FIGURES[name]:
+            return ["unreviewed figure digest"]
+        return []
     if len(raw) > 240000 or b"\0" in raw:
         return ["binary or oversized"]
     try:

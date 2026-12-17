@@ -10,6 +10,13 @@
 !/src/general_quant/pipelines/protocol.json
 !/tests/**/*.py
 !/docs/*.md
+!/docs/figures/performance.png
+!/docs/figures/selection.png
+!/docs/figures/lineage.png
+!/docs/figures/lineage.mmd
+!/docs/figures/research-tree.png
+!/docs/figures/research-tree.mmd
+!/docs/figures/research-atlas.pdf
 !/experiments/*/README.md
 !/experiments/*/expected.json
 !/scripts/check_release.py
